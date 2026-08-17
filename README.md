@@ -1,4 +1,4 @@
-# Repositor Name : git-practice-2
+# Repository Name : git-practice-2
 
 ## About 
 
@@ -6,4 +6,4 @@
 
 ## Objectives
 
-The main objective of this repo is to understand the end to end flow of git and github with a hands-on practice approach
+The main objective of this repo is to understand the end to end flow of Git and GitHub with a hands-on practice approach
